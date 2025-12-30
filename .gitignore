@@ -1,0 +1,12 @@
+# Ignore data files
+data/raw/
+data/processed/
+
+# Ignore Python and Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore virtual environment
+venv/
+.env
